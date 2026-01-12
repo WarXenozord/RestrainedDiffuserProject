@@ -1,0 +1,79 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+
+application     simpleFoam;
+
+startFrom       startTime;
+startTime       0;
+stopAt          endTime;
+endTime         10;
+deltaT          1;
+
+writeControl    timeStep;
+writeInterval   5;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+writePrecision  8;
+
+runTimeModifiable true;
+
+functions
+{
+    inletOutletPlanes
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+
+        writeControl    writeTime;
+        writeInterval   1;
+
+        writeFields     false;
+
+        operation       areaAverage;
+        fields          (p U);
+
+        selectionMode   sampledSurface;
+
+        sampledSurface
+        {
+            type        cuttingPlane;
+            planeType   pointAndNormal;
+            point       (0.1 0 0);
+            normal      (1 0 0);
+            triangulate true;
+        }
+    }
+
+    outletPlane
+    {
+        type            surfaceFieldValue;
+        libs            ("libfieldFunctionObjects.so");
+
+        writeControl    writeTime;
+        writeInterval   1;
+
+        writeFields     false;
+
+        operation       areaAverage;
+        fields          (p U);
+
+        selectionMode   sampledSurface;
+
+        sampledSurface
+        {
+            type        cuttingPlane;
+            planeType   pointAndNormal;
+            point       (5.9 0 0);
+            normal      (1 0 0);
+            triangulate true;
+        }
+    }
+}
