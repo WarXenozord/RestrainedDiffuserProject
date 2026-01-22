@@ -27,53 +27,54 @@ runTimeModifiable true;
 
 functions
 {
-    inletOutletPlanes
+    inletP0
     {
-        type            surfaceFieldValue;
-        libs            ("libfieldFunctionObjects.so");
+        type surfaces;
 
-        writeControl    writeTime;
-        writeInterval   1;
+        writeControl writeTime;
+        writeInterval 1;
+        writeData true;   
 
-        writeFields     false;
+        surfaceFormat raw;
+        interpolationScheme cellPoint;
 
-        operation       areaAverage;
-        fields          (p U);
+        fields (p U);
+        operation areaAverage;
 
-        selectionMode   sampledSurface;
-
-        sampledSurface
-        {
-            type        cuttingPlane;
-            planeType   pointAndNormal;
-            point       (0.1 0 0);
-            normal      (1 0 0);
-            triangulate true;
-        }
+        surfaces
+        (
+            inletPlane
+            {
+                type cuttingPlane;
+                planeType pointAndNormal;
+                point (0.1 0 0);
+                normal (1 0 0);
+                triangulate true;
+            }
+        );
     }
 
-    outletPlane
+    outletP0
     {
-        type            surfaceFieldValue;
-        libs            ("libfieldFunctionObjects.so");
+        type surfaces;
 
-        writeControl    writeTime;
-        writeInterval   1;
+        writeControl writeTime;
+        writeInterval 1;
+        writeData true;   
 
-        writeFields     false;
+        surfaceFormat raw;
+        interpolationScheme cellPoint;
 
-        operation       areaAverage;
-        fields          (p U);
+        fields (p U);
+        operation areaAverage;
 
-        selectionMode   sampledSurface;
-
-        sampledSurface
-        {
-            type        cuttingPlane;
-            planeType   pointAndNormal;
-            point       (5.9 0 0);
-            normal      (1 0 0);
-            triangulate true;
-        }
+        surfaces
+        (
+            outletPatch
+            {
+                type patch;
+                patches (outlet);
+            }
+        );
     }
 }

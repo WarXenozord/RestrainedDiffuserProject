@@ -3,3 +3,5 @@ dynamicCode
 5
 10
 diffuserHF/constant/polyMesh
+*.out
+log.*

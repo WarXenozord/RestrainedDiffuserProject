@@ -1,0 +1,25 @@
+environment
+  tabular_data
+    tabular_data_file = 'dakota.dat'
+
+method
+  coliny_pattern_search
+    max_iterations = 40
+
+variables
+  continuous_design = 3
+    initial_point   0.5   4.0   5.0
+    lower_bounds    0.3   1.1   2.0
+    upper_bounds    0.8   4.0   5.0
+    descriptors     'Rin' 'AR' 'Lratio'
+
+interface
+  analysis_driver = 'run.py'
+  fork
+    parameters_file = 'params.in'
+    results_file    = 'results.out'
+
+responses
+  objective_functions = 1
+  no_gradients
+  no_hessians

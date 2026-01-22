@@ -1,0 +1,3100 @@
+Dakota version 6.23 released Nov. 17 2025.
+Repository revision a3b2eb477 (2025-11-12) built Nov 13 2025 08:15:56.
+Running MPI Dakota executable in serial mode.
+Start time: Thu Jan 22 10:17:38 2026
+
+------------------
+Begin Dakota input
+------------------
+environment
+  tabular_data
+    tabular_data_file = 'dakota.dat'
+
+method
+  coliny_pattern_search
+    max_iterations = 40
+
+variables
+  continuous_design = 3
+    initial_point   0.5   4.0   5.0
+    lower_bounds    0.3   1.1   2.0
+    upper_bounds    0.8   4.0   5.0
+    descriptors     'Rin' 'AR' 'Lratio'
+
+interface
+  analysis_driver = 'run.py'
+  fork
+    parameters_file = 'params.in'
+    results_file    = 'results.out'
+
+responses
+  objective_functions = 1
+  no_gradients
+  no_hessians
+----------------
+End Dakota input
+----------------
+
+Using provided Dakota input string
+Writing new restart file 'dakota.rst'.
+
+Seed (system-generated) = 1769087858
+
+>>>>> Executing environment.
+
+>>>>> Running coliny_pattern_search iterator.
+
+---------------------
+Begin Evaluation    1
+---------------------
+Parameters for evaluation 1:
+                      5.0000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 1:
+Active set vector = { 1 }
+                      2.7252700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    2
+---------------------
+Parameters for evaluation 2:
+                      5.5000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 2:
+Active set vector = { 1 }
+                      2.0481100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    3
+---------------------
+Parameters for evaluation 3:
+                      4.5000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 3:
+Active set vector = { 1 }
+                      2.3637200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    4
+---------------------
+Parameters for evaluation 4:
+                      5.0000000000e-01 Rin
+                      3.7100000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 4:
+Active set vector = { 1 }
+                      3.4774300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    5
+---------------------
+Parameters for evaluation 5:
+                      5.0000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.7000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 5:
+Active set vector = { 1 }
+                      5.5427900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    6
+---------------------
+Parameters for evaluation 6:
+                      6.0000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 6:
+Active set vector = { 1 }
+                      2.5050600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    7
+---------------------
+Parameters for evaluation 7:
+                      5.5000000000e-01 Rin
+                      3.7100000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 7:
+Active set vector = { 1 }
+                      2.8951200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    8
+---------------------
+Parameters for evaluation 8:
+                      5.5000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.7000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 8:
+Active set vector = { 1 }
+                      5.1435800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation    9
+---------------------
+Parameters for evaluation 9:
+                      5.7500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 9:
+Active set vector = { 1 }
+                      2.3787000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   10
+---------------------
+Parameters for evaluation 10:
+                      5.2500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 10:
+Active set vector = { 1 }
+                      1.3232600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   11
+---------------------
+Parameters for evaluation 11:
+                      5.5000000000e-01 Rin
+                      3.8550000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 11:
+Active set vector = { 1 }
+                      2.4348700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   12
+---------------------
+Parameters for evaluation 12:
+                      5.5000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 12:
+Active set vector = { 1 }
+                      1.3379400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   13
+---------------------
+Parameters for evaluation 13:
+                      5.2500000000e-01 Rin
+                      3.8550000000e+00 AR
+                      5.0000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 13:
+Active set vector = { 1 }
+                      2.1882300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   14
+---------------------
+Parameters for evaluation 14:
+                      5.2500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 14:
+Active set vector = { 1 }
+                      1.0256800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   15
+---------------------
+Parameters for evaluation 15:
+                      5.0000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 15:
+Active set vector = { 1 }
+                      1.2354900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   16
+---------------------
+Parameters for evaluation 16:
+                      5.2500000000e-01 Rin
+                      3.8550000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 16:
+Active set vector = { 1 }
+                      1.1898800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   17
+---------------------
+Parameters for evaluation 17:
+                      5.2500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.7000000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 17:
+Active set vector = { 1 }
+                      5.3619800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   18
+---------------------
+Parameters for evaluation 18:
+                      5.3750000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 18:
+Active set vector = { 1 }
+                      1.4510100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   19
+---------------------
+Parameters for evaluation 19:
+                      5.2500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.9250000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 19:
+Active set vector = { 1 }
+                      1.3610700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   20
+---------------------
+Parameters for evaluation 20:
+                      5.1250000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 20:
+Active set vector = { 1 }
+                      1.1614000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   21
+---------------------
+Parameters for evaluation 21:
+                      5.2500000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 21:
+Active set vector = { 1 }
+                      6.9473000000e-02 obj_fn
+
+
+
+---------------------
+Begin Evaluation   22
+---------------------
+Parameters for evaluation 22:
+                      5.2500000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.7750000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 22:
+Active set vector = { 1 }
+                      3.5809900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   23
+---------------------
+Parameters for evaluation 23:
+                      5.3750000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 23:
+Active set vector = { 1 }
+                     -6.3701300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   24
+---------------------
+Parameters for evaluation 24:
+                      5.2500000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.9250000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 24:
+Active set vector = { 1 }
+                      6.3908900000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   25
+---------------------
+Parameters for evaluation 25:
+                      5.1250000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 25:
+Active set vector = { 1 }
+                      4.0139800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   26
+---------------------
+Parameters for evaluation 26:
+                      5.2500000000e-01 Rin
+                      3.8550000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 26:
+Active set vector = { 1 }
+                      1.1898800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   27
+---------------------
+Parameters for evaluation 27:
+                      5.2500000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.7750000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 27:
+Active set vector = { 1 }
+                      3.7606200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   28
+---------------------
+Parameters for evaluation 28:
+                      5.5000000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 28:
+Active set vector = { 1 }
+                     -8.5078900000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   29
+---------------------
+Parameters for evaluation 29:
+                      5.3750000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.9250000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 29:
+Active set vector = { 1 }
+                      1.2102200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   30
+---------------------
+Parameters for evaluation 30:
+                      5.3750000000e-01 Rin
+                      3.8550000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 30:
+Active set vector = { 1 }
+                      1.1239600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   31
+---------------------
+Parameters for evaluation 31:
+                      5.3750000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.7750000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 31:
+Active set vector = { 1 }
+                      3.8416900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   32
+---------------------
+Parameters for evaluation 32:
+                      5.6250000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 32:
+Active set vector = { 1 }
+                     -7.9699500000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   33
+---------------------
+Parameters for evaluation 33:
+                      5.5000000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 33:
+Active set vector = { 1 }
+                      1.3379400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   34
+---------------------
+Parameters for evaluation 34:
+                      5.5000000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.9250000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 34:
+Active set vector = { 1 }
+                      1.1291300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   35
+---------------------
+Parameters for evaluation 35:
+                      5.5000000000e-01 Rin
+                      3.8550000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 35:
+Active set vector = { 1 }
+                      1.3989500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   36
+---------------------
+Parameters for evaluation 36:
+                      5.5000000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.7750000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 36:
+Active set vector = { 1 }
+                      3.3755400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   37
+---------------------
+Parameters for evaluation 37:
+                      5.5625000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 37:
+Active set vector = { 1 }
+                     -8.6172400000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   38
+---------------------
+Parameters for evaluation 38:
+                      5.5000000000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 38:
+Active set vector = { 1 }
+                     -3.4880800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   39
+---------------------
+Parameters for evaluation 39:
+                      5.5000000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 39:
+Active set vector = { 1 }
+                      1.1041300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   40
+---------------------
+Parameters for evaluation 40:
+                      5.4375000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 40:
+Active set vector = { 1 }
+                     -7.4747500000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   41
+---------------------
+Parameters for evaluation 41:
+                      5.5000000000e-01 Rin
+                      3.8912500000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 41:
+Active set vector = { 1 }
+                      4.7824000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   42
+---------------------
+Parameters for evaluation 42:
+                      5.5000000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8125000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 42:
+Active set vector = { 1 }
+                      3.7006300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   43
+---------------------
+Parameters for evaluation 43:
+                      5.5625000000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 43:
+Active set vector = { 1 }
+                     -4.0389500000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   44
+---------------------
+Parameters for evaluation 44:
+                      5.5625000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 44:
+Active set vector = { 1 }
+                      1.0733100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   45
+---------------------
+Parameters for evaluation 45:
+                      5.5625000000e-01 Rin
+                      3.8912500000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 45:
+Active set vector = { 1 }
+                      4.5868600000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   46
+---------------------
+Parameters for evaluation 46:
+                      5.5625000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8125000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 46:
+Active set vector = { 1 }
+                      3.8197800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   47
+---------------------
+Parameters for evaluation 47:
+                      5.5937500000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 47:
+Active set vector = { 1 }
+                     -8.4929200000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   48
+---------------------
+Parameters for evaluation 48:
+                      5.5625000000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 48:
+Active set vector = { 1 }
+                     -1.0562000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   49
+---------------------
+Parameters for evaluation 49:
+                      5.5625000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 49:
+Active set vector = { 1 }
+                     -1.0759800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   50
+---------------------
+Parameters for evaluation 50:
+                      5.5312500000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 50:
+Active set vector = { 1 }
+                     -8.8457800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   51
+---------------------
+Parameters for evaluation 51:
+                      5.5625000000e-01 Rin
+                      3.9093750000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 51:
+Active set vector = { 1 }
+                     -8.3056400000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   52
+---------------------
+Parameters for evaluation 52:
+                      5.5625000000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8312500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 52:
+Active set vector = { 1 }
+                     -9.1883000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   53
+---------------------
+Parameters for evaluation 53:
+                      5.5937500000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 53:
+Active set vector = { 1 }
+                     -1.0802100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   54
+---------------------
+Parameters for evaluation 54:
+                      5.5625000000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 54:
+Active set vector = { 1 }
+                     -1.1985300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   55
+---------------------
+Parameters for evaluation 55:
+                      5.5312500000e-01 Rin
+                      3.9275000000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 55:
+Active set vector = { 1 }
+                     -1.0549700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   56
+---------------------
+Parameters for evaluation 56:
+                      5.5625000000e-01 Rin
+                      3.9093750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 56:
+Active set vector = { 1 }
+                      1.4450000000e-02 obj_fn
+
+
+
+---------------------
+Begin Evaluation   57
+---------------------
+Parameters for evaluation 57:
+                      5.5937500000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 57:
+Active set vector = { 1 }
+                     -1.2502100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   58
+---------------------
+Parameters for evaluation 58:
+                      5.5625000000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 58:
+Active set vector = { 1 }
+                     -1.2820900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   59
+---------------------
+Parameters for evaluation 59:
+                      5.5625000000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 59:
+Active set vector = { 1 }
+                      1.2528200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   60
+---------------------
+Parameters for evaluation 60:
+                      5.5312500000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 60:
+Active set vector = { 1 }
+                     -1.1677900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   61
+---------------------
+Parameters for evaluation 61:
+                      5.5937500000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 61:
+Active set vector = { 1 }
+                     -1.3192600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   62
+---------------------
+Parameters for evaluation 62:
+                      5.5625000000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 62:
+Active set vector = { 1 }
+                     -1.3816600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   63
+---------------------
+Parameters for evaluation 63:
+                      5.5625000000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 63:
+Active set vector = { 1 }
+                      1.4581500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   64
+---------------------
+Parameters for evaluation 64:
+                      5.5312500000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 64:
+Active set vector = { 1 }
+                     -1.2520900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   65
+---------------------
+Parameters for evaluation 65:
+                      5.5937500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 65:
+Active set vector = { 1 }
+                     -1.3880400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   66
+---------------------
+Parameters for evaluation 66:
+                      5.5625000000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 66:
+Active set vector = { 1 }
+                     -1.3650100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   67
+---------------------
+Parameters for evaluation 67:
+                      5.5625000000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 67:
+Active set vector = { 1 }
+                      1.1469600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   68
+---------------------
+Parameters for evaluation 68:
+                      5.5312500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 68:
+Active set vector = { 1 }
+                     -1.3599000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   69
+---------------------
+Parameters for evaluation 69:
+                      5.5625000000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 69:
+Active set vector = { 1 }
+                      1.2183300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   70
+---------------------
+Parameters for evaluation 70:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 70:
+Active set vector = { 1 }
+                     -1.3964400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   71
+---------------------
+Parameters for evaluation 71:
+                      5.5937500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.9062500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 71:
+Active set vector = { 1 }
+                      1.2978500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   72
+---------------------
+Parameters for evaluation 72:
+                      5.5312500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 72:
+Active set vector = { 1 }
+                     -1.3599000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   73
+---------------------
+Parameters for evaluation 73:
+                      5.5937500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8312500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 73:
+Active set vector = { 1 }
+                      1.4183700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   74
+---------------------
+Parameters for evaluation 74:
+                      5.7187500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 74:
+Active set vector = { 1 }
+                     -1.2942800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   75
+---------------------
+Parameters for evaluation 75:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.9062500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 75:
+Active set vector = { 1 }
+                      1.3032800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   76
+---------------------
+Parameters for evaluation 76:
+                      5.6562500000e-01 Rin
+                      3.9456250000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 76:
+Active set vector = { 1 }
+                     -1.1455100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   77
+---------------------
+Parameters for evaluation 77:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8312500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 77:
+Active set vector = { 1 }
+                     -1.3423000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   78
+---------------------
+Parameters for evaluation 78:
+                      5.6875000000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 78:
+Active set vector = { 1 }
+                     -1.3549200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   79
+---------------------
+Parameters for evaluation 79:
+                      5.6562500000e-01 Rin
+                      4.0000000000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 79:
+Active set vector = { 1 }
+                      1.3020000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   80
+---------------------
+Parameters for evaluation 80:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8875000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 80:
+Active set vector = { 1 }
+                      1.1646700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   81
+---------------------
+Parameters for evaluation 81:
+                      5.6250000000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 81:
+Active set vector = { 1 }
+                     -1.3932500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   82
+---------------------
+Parameters for evaluation 82:
+                      5.6562500000e-01 Rin
+                      3.9637500000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 82:
+Active set vector = { 1 }
+                     -1.2719100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   83
+---------------------
+Parameters for evaluation 83:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8500000000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 83:
+Active set vector = { 1 }
+                     -1.1439000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   84
+---------------------
+Parameters for evaluation 84:
+                      5.6718750000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 84:
+Active set vector = { 1 }
+                     -1.3861200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   85
+---------------------
+Parameters for evaluation 85:
+                      5.6562500000e-01 Rin
+                      3.9909375000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 85:
+Active set vector = { 1 }
+                     -4.4627200000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   86
+---------------------
+Parameters for evaluation 86:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8781250000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 86:
+Active set vector = { 1 }
+                      1.4347900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   87
+---------------------
+Parameters for evaluation 87:
+                      5.6406250000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 87:
+Active set vector = { 1 }
+                     -1.3957700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   88
+---------------------
+Parameters for evaluation 88:
+                      5.6562500000e-01 Rin
+                      3.9728125000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 88:
+Active set vector = { 1 }
+                     -1.3407300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   89
+---------------------
+Parameters for evaluation 89:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8593750000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 89:
+Active set vector = { 1 }
+                     -1.2402900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   90
+---------------------
+Parameters for evaluation 90:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 90:
+Active set vector = { 1 }
+                     -1.3825200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   91
+---------------------
+Parameters for evaluation 91:
+                      5.6562500000e-01 Rin
+                      3.9864062500e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 91:
+Active set vector = { 1 }
+                     -1.4269700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   92
+---------------------
+Parameters for evaluation 92:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 92:
+Active set vector = { 1 }
+                     -1.4406600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   93
+---------------------
+Parameters for evaluation 93:
+                      5.6484375000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 93:
+Active set vector = { 1 }
+                     -1.3968200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   94
+---------------------
+Parameters for evaluation 94:
+                      5.6562500000e-01 Rin
+                      3.9773437500e+00 AR
+                      4.8687500000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 94:
+Active set vector = { 1 }
+                     -1.3786300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   95
+---------------------
+Parameters for evaluation 95:
+                      5.6562500000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8640625000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 95:
+Active set vector = { 1 }
+                     -1.3527600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   96
+---------------------
+Parameters for evaluation 96:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 96:
+Active set vector = { 1 }
+                     -1.4422500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   97
+---------------------
+Parameters for evaluation 97:
+                      5.6562500000e-01 Rin
+                      3.9864062500e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 97:
+Active set vector = { 1 }
+                     -4.4140500000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation   98
+---------------------
+Parameters for evaluation 98:
+                      5.6484375000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 98:
+Active set vector = { 1 }
+                     -1.4389800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation   99
+---------------------
+Parameters for evaluation 99:
+                      5.6562500000e-01 Rin
+                      3.9773437500e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 99:
+Active set vector = { 1 }
+                     -1.4188900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  100
+---------------------
+Parameters for evaluation 100:
+                      5.6718750000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 100:
+Active set vector = { 1 }
+                     -1.4342200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  101
+---------------------
+Parameters for evaluation 101:
+                      5.6640625000e-01 Rin
+                      3.9864062500e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 101:
+Active set vector = { 1 }
+                     -4.4258000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  102
+---------------------
+Parameters for evaluation 102:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8781250000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 102:
+Active set vector = { 1 }
+                      1.4360900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  103
+---------------------
+Parameters for evaluation 103:
+                      5.6640625000e-01 Rin
+                      3.9773437500e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 103:
+Active set vector = { 1 }
+                     -1.4142400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  104
+---------------------
+Parameters for evaluation 104:
+                      5.6679687500e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 104:
+Active set vector = { 1 }
+                     -1.4417700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  105
+---------------------
+Parameters for evaluation 105:
+                      5.6640625000e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 105:
+Active set vector = { 1 }
+                     -4.3180300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  106
+---------------------
+Parameters for evaluation 106:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8757812500e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 106:
+Active set vector = { 1 }
+                      1.5111000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  107
+---------------------
+Parameters for evaluation 107:
+                      5.6601562500e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 107:
+Active set vector = { 1 }
+                     -1.4414600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  108
+---------------------
+Parameters for evaluation 108:
+                      5.6640625000e-01 Rin
+                      3.9796093750e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 108:
+Active set vector = { 1 }
+                     -1.4314600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  109
+---------------------
+Parameters for evaluation 109:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8710937500e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 109:
+Active set vector = { 1 }
+                     -1.4244100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  110
+---------------------
+Parameters for evaluation 110:
+                      5.6660156250e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 110:
+Active set vector = { 1 }
+                     -1.4426500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  111
+---------------------
+Parameters for evaluation 111:
+                      5.6640625000e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 111:
+Active set vector = { 1 }
+                     -1.4475500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  112
+---------------------
+Parameters for evaluation 112:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8746093750e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 112:
+Active set vector = { 1 }
+                      1.5489700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  113
+---------------------
+Parameters for evaluation 113:
+                      5.6621093750e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 113:
+Active set vector = { 1 }
+                     -1.4418600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  114
+---------------------
+Parameters for evaluation 114:
+                      5.6640625000e-01 Rin
+                      3.9807421875e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 114:
+Active set vector = { 1 }
+                     -1.4368700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  115
+---------------------
+Parameters for evaluation 115:
+                      5.6640625000e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8722656250e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 115:
+Active set vector = { 1 }
+                     -1.4368700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  116
+---------------------
+Parameters for evaluation 116:
+                      5.6660156250e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 116:
+Active set vector = { 1 }
+                     -1.4480500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  117
+---------------------
+Parameters for evaluation 117:
+                      5.6640625000e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 117:
+Active set vector = { 1 }
+                     -4.3180300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  118
+---------------------
+Parameters for evaluation 118:
+                      5.6640625000e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8746093750e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 118:
+Active set vector = { 1 }
+                      1.5763200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  119
+---------------------
+Parameters for evaluation 119:
+                      5.6621093750e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 119:
+Active set vector = { 1 }
+                     -1.4471500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  120
+---------------------
+Parameters for evaluation 120:
+                      5.6640625000e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8722656250e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 120:
+Active set vector = { 1 }
+                     -1.4429900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  121
+---------------------
+Parameters for evaluation 121:
+                      5.6679687500e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 121:
+Active set vector = { 1 }
+                     -1.4484900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  122
+---------------------
+Parameters for evaluation 122:
+                      5.6660156250e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 122:
+Active set vector = { 1 }
+                     -4.3212300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  123
+---------------------
+Parameters for evaluation 123:
+                      5.6660156250e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8746093750e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 123:
+Active set vector = { 1 }
+                      1.5769500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  124
+---------------------
+Parameters for evaluation 124:
+                      5.6660156250e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8722656250e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 124:
+Active set vector = { 1 }
+                     -1.4418300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  125
+---------------------
+Parameters for evaluation 125:
+                      5.6699218750e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 125:
+Active set vector = { 1 }
+                     -1.4467500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  126
+---------------------
+Parameters for evaluation 126:
+                      5.6679687500e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 126:
+Active set vector = { 1 }
+                     -4.3244000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  127
+---------------------
+Parameters for evaluation 127:
+                      5.6679687500e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8746093750e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 127:
+Active set vector = { 1 }
+                      1.5775700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  128
+---------------------
+Parameters for evaluation 128:
+                      5.6679687500e-01 Rin
+                      3.9818750000e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 128:
+Active set vector = { 1 }
+                     -1.4417700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  129
+---------------------
+Parameters for evaluation 129:
+                      5.6679687500e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8722656250e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 129:
+Active set vector = { 1 }
+                     -1.4380800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  130
+---------------------
+Parameters for evaluation 130:
+                      5.6689453125e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 130:
+Active set vector = { 1 }
+                     -1.4486300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  131
+---------------------
+Parameters for evaluation 131:
+                      5.6679687500e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 131:
+Active set vector = { 1 }
+                     -1.4511100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  132
+---------------------
+Parameters for evaluation 132:
+                      5.6679687500e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8740234375e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 132:
+Active set vector = { 1 }
+                     -1.4507100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  133
+---------------------
+Parameters for evaluation 133:
+                      5.6669921875e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 133:
+Active set vector = { 1 }
+                     -1.4482700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  134
+---------------------
+Parameters for evaluation 134:
+                      5.6679687500e-01 Rin
+                      3.9824414062e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 134:
+Active set vector = { 1 }
+                     -1.4457800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  135
+---------------------
+Parameters for evaluation 135:
+                      5.6679687500e-01 Rin
+                      3.9830078125e+00 AR
+                      4.8728515625e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 135:
+Active set vector = { 1 }
+                     -1.4443000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  136
+---------------------
+Parameters for evaluation 136:
+                      5.6689453125e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 136:
+Active set vector = { 1 }
+                     -1.4513300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  137
+---------------------
+Parameters for evaluation 137:
+                      5.6679687500e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8740234375e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 137:
+Active set vector = { 1 }
+                     -4.3333100000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  138
+---------------------
+Parameters for evaluation 138:
+                      5.6669921875e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 138:
+Active set vector = { 1 }
+                     -1.4509000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  139
+---------------------
+Parameters for evaluation 139:
+                      5.6679687500e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8728515625e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 139:
+Active set vector = { 1 }
+                     -1.4486400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  140
+---------------------
+Parameters for evaluation 140:
+                      5.6699218750e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 140:
+Active set vector = { 1 }
+                     -1.4510300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  141
+---------------------
+Parameters for evaluation 141:
+                      5.6689453125e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 141:
+Active set vector = { 1 }
+                     -4.3259600000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  142
+---------------------
+Parameters for evaluation 142:
+                      5.6689453125e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8740234375e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 142:
+Active set vector = { 1 }
+                     -4.3349000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  143
+---------------------
+Parameters for evaluation 143:
+                      5.6689453125e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8728515625e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 143:
+Active set vector = { 1 }
+                     -1.4467700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  144
+---------------------
+Parameters for evaluation 144:
+                      5.6694335937e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 144:
+Active set vector = { 1 }
+                     -1.4514300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  145
+---------------------
+Parameters for evaluation 145:
+                      5.6689453125e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 145:
+Active set vector = { 1 }
+                     -1.4526700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  146
+---------------------
+Parameters for evaluation 146:
+                      5.6689453125e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8737304687e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 146:
+Active set vector = { 1 }
+                     -1.4524800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  147
+---------------------
+Parameters for evaluation 147:
+                      5.6684570313e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 147:
+Active set vector = { 1 }
+                     -1.4512200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  148
+---------------------
+Parameters for evaluation 148:
+                      5.6689453125e-01 Rin
+                      3.9832910156e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 148:
+Active set vector = { 1 }
+                     -1.4500500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  149
+---------------------
+Parameters for evaluation 149:
+                      5.6689453125e-01 Rin
+                      3.9835742187e+00 AR
+                      4.8731445312e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 149:
+Active set vector = { 1 }
+                     -1.4498700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  150
+---------------------
+Parameters for evaluation 150:
+                      5.6694335937e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 150:
+Active set vector = { 1 }
+                     -1.4527800000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  151
+---------------------
+Parameters for evaluation 151:
+                      5.6689453125e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8737304687e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 151:
+Active set vector = { 1 }
+                     -4.3304100000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  152
+---------------------
+Parameters for evaluation 152:
+                      5.6684570313e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 152:
+Active set vector = { 1 }
+                     -1.4525600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  153
+---------------------
+Parameters for evaluation 153:
+                      5.6689453125e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8731445312e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 153:
+Active set vector = { 1 }
+                     -1.4515100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  154
+---------------------
+Parameters for evaluation 154:
+                      5.6699218750e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 154:
+Active set vector = { 1 }
+                     -4.3140800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  155
+---------------------
+Parameters for evaluation 155:
+                      5.6694335937e-01 Rin
+                      3.9841406250e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 155:
+Active set vector = { 1 }
+                     -4.3267400000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  156
+---------------------
+Parameters for evaluation 156:
+                      5.6694335937e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8737304687e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 156:
+Active set vector = { 1 }
+                     -4.3311700000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  157
+---------------------
+Parameters for evaluation 157:
+                      5.6694335937e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8731445312e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 157:
+Active set vector = { 1 }
+                     -1.4510300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  158
+---------------------
+Parameters for evaluation 158:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 158:
+Active set vector = { 1 }
+                     -1.4528300000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  159
+---------------------
+Parameters for evaluation 159:
+                      5.6694335937e-01 Rin
+                      3.9839990234e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 159:
+Active set vector = { 1 }
+                     -4.3200300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  160
+---------------------
+Parameters for evaluation 160:
+                      5.6694335937e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8735839844e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 160:
+Active set vector = { 1 }
+                     -4.3222300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  161
+---------------------
+Parameters for evaluation 161:
+                      5.6691894531e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 161:
+Active set vector = { 1 }
+                     -1.4527200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  162
+---------------------
+Parameters for evaluation 162:
+                      5.6694335937e-01 Rin
+                      3.9837158203e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 162:
+Active set vector = { 1 }
+                     -1.4521000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  163
+---------------------
+Parameters for evaluation 163:
+                      5.6694335937e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8732910156e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 163:
+Active set vector = { 1 }
+                     -1.4522000000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  164
+---------------------
+Parameters for evaluation 164:
+                      5.6696777344e-01 Rin
+                      3.9839990234e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 164:
+Active set vector = { 1 }
+                     -4.3204200000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  165
+---------------------
+Parameters for evaluation 165:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8735839844e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 165:
+Active set vector = { 1 }
+                     -4.3226300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  166
+---------------------
+Parameters for evaluation 166:
+                      5.6696777344e-01 Rin
+                      3.9837158203e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 166:
+Active set vector = { 1 }
+                     -1.4521600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  167
+---------------------
+Parameters for evaluation 167:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8732910156e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 167:
+Active set vector = { 1 }
+                     -1.4521200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  168
+---------------------
+Parameters for evaluation 168:
+                      5.6697998047e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 168:
+Active set vector = { 1 }
+                     -4.3139200000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  169
+---------------------
+Parameters for evaluation 169:
+                      5.6696777344e-01 Rin
+                      3.9839282227e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 169:
+Active set vector = { 1 }
+                     -4.3170700000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  170
+---------------------
+Parameters for evaluation 170:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8735107422e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 170:
+Active set vector = { 1 }
+                     -4.3181800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  171
+---------------------
+Parameters for evaluation 171:
+                      5.6695556641e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 171:
+Active set vector = { 1 }
+                     -1.4528100000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  172
+---------------------
+Parameters for evaluation 172:
+                      5.6696777344e-01 Rin
+                      3.9837866211e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 172:
+Active set vector = { 1 }
+                     -1.4524900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  173
+---------------------
+Parameters for evaluation 173:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8733642578e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 173:
+Active set vector = { 1 }
+                     -1.4525400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  174
+---------------------
+Parameters for evaluation 174:
+                      5.6697387695e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 174:
+Active set vector = { 1 }
+                     -4.3138100000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  175
+---------------------
+Parameters for evaluation 175:
+                      5.6696777344e-01 Rin
+                      3.9838928223e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 175:
+Active set vector = { 1 }
+                     -4.3153800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  176
+---------------------
+Parameters for evaluation 176:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734741211e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 176:
+Active set vector = { 1 }
+                     -4.3159300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  177
+---------------------
+Parameters for evaluation 177:
+                      5.6696166992e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 177:
+Active set vector = { 1 }
+                     -1.4528200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  178
+---------------------
+Parameters for evaluation 178:
+                      5.6696777344e-01 Rin
+                      3.9838220215e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 178:
+Active set vector = { 1 }
+                     -1.4526700000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  179
+---------------------
+Parameters for evaluation 179:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734008789e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 179:
+Active set vector = { 1 }
+                     -1.4526900000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  180
+---------------------
+Parameters for evaluation 180:
+                      5.6697082520e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 180:
+Active set vector = { 1 }
+                     -1.4528400000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  181
+---------------------
+Parameters for evaluation 181:
+                      5.6696777344e-01 Rin
+                      3.9838751221e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 181:
+Active set vector = { 1 }
+                     -4.3145300000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  182
+---------------------
+Parameters for evaluation 182:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734558105e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 182:
+Active set vector = { 1 }
+                     -4.3148200000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  183
+---------------------
+Parameters for evaluation 183:
+                      5.6696472168e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 183:
+Active set vector = { 1 }
+                     -1.4528200000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  184
+---------------------
+Parameters for evaluation 184:
+                      5.6696777344e-01 Rin
+                      3.9838397217e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 184:
+Active set vector = { 1 }
+                     -1.4527500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  185
+---------------------
+Parameters for evaluation 185:
+                      5.6696777344e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734191895e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 185:
+Active set vector = { 1 }
+                     -1.4527600000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  186
+---------------------
+Parameters for evaluation 186:
+                      5.6697387695e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 186:
+Active set vector = { 1 }
+                     -4.3138100000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  187
+---------------------
+Parameters for evaluation 187:
+                      5.6697082520e-01 Rin
+                      3.9838751221e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 187:
+Active set vector = { 1 }
+                     -4.3146000000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  188
+---------------------
+Parameters for evaluation 188:
+                      5.6697082520e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734558105e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 188:
+Active set vector = { 1 }
+                     -4.3148800000e-01 obj_fn
+
+
+
+---------------------
+Begin Evaluation  189
+---------------------
+Parameters for evaluation 189:
+                      5.6697082520e-01 Rin
+                      3.9838397217e+00 AR
+                      4.8734375000e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 189:
+Active set vector = { 1 }
+                     -1.4527500000e+00 obj_fn
+
+
+
+---------------------
+Begin Evaluation  190
+---------------------
+Parameters for evaluation 190:
+                      5.6697082520e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734191895e+00 Lratio
+
+blocking fork: run.py params.in results.out
+
+Active response data for evaluation 190:
+Active set vector = { 1 }
+                     -1.4527700000e+00 obj_fn
+
+
+<<<<< Function evaluation summary: 190 total (190 new, 0 duplicate)
+<<<<< Best parameters          =
+                      5.6697082520e-01 Rin
+                      3.9838574219e+00 AR
+                      4.8734375000e+00 Lratio
+<<<<< Best objective function  =
+                     -1.4528400000e+00
+<<<<< Best evaluation ID: 180
+
+
+<<<<< Iterator coliny_pattern_search completed.
+<<<<< Environment execution completed.
+DAKOTA execution time in seconds:
+  Total CPU        =   0.111002 [parent =   0.110996, child =      6e-06]
+  Total wall clock =    65.9302

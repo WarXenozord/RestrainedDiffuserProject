@@ -9,50 +9,18 @@ FoamFile
 
 convertToMeters 1;
 
-// --------------------
-// PARAMETERS (Dakota-controlled later)
-// --------------------
-
-Rin     0.5;        // inlet radius
-AR      4.0;        // area ratio Aout/Ain
-Lratio  6.0;        // length / (2*Rin)
-thetaDeg 2.5;       // half wedge angle (DO NOT optimize)
-
-// --------------------
-// DERIVED QUANTITIES
-// --------------------
-
-Rout    #calc "sqrt($AR)*$Rin";
-L       #calc "$Lratio*2*$Rin";
-
-theta   #calc "$thetaDeg*Foam::constant::mathematical::pi/180";
-
-zin     #calc "$Rin*sin($theta)";
-zinNeg  #calc "-1*$zin";
-
-zout    #calc "$Rout*sin($theta)";
-zoutNeg #calc "-1*$zout";
-
-// --------------------
-// VERTICES
-// --------------------
-
 vertices
 (
     (0 0        0)
-    (0 $Rin     $zin)
-    (0 $Rin     $zinNeg)
+    (0 0.5669708251953124    .02473092004903853355)
+    (0 0.5669708251953124    -.02473092004903853355)
     (0 0        0)
 
-    ($L 0        0)
-    ($L $Rout    $zout)
-    ($L $Rout    $zoutNeg)
-    ($L 0        0)
+    (5.52617299873381642241 0        0)
+    (5.52617299873381642241 1.13165124452844980314   .04936193399755101954)
+    (5.52617299873381642241 1.13165124452844980314   -.04936193399755101954)
+    (5.52617299873381642241 0        0)
 );
-
-// --------------------
-// BLOCK
-// --------------------
 
 blocks
 (
@@ -60,10 +28,6 @@ blocks
         (60 40 1)
         simpleGrading (1 1 1)
 );
-
-// --------------------
-// BOUNDARIES
-// --------------------
 
 boundary
 (
